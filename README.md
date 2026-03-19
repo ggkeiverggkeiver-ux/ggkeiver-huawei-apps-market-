@@ -1,2 +1,2 @@
 # ggkeiver-huawei-apps-market-
-this huawei apps marektt is my apps markett fpr huaweis
+this huawei apps market is my apps markett for huaweis
